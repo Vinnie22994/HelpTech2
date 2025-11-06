@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Help-Tech: Banco de Códigos</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css"/>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top" style="background-color: #7F00D4;">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><img class="logo" src="imgs/Logo%20Help%20Tech.png"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+        <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre</a></li>
+        <li class="nav-item"><a class="nav-link" href="Tutoriais.html">Tutoriais</a></li>
+        <li class="nav-item"><a class="nav-link active" href="Banco%20de%20Códigos.html">Banco de Códigos</a></li>
+        <li class="nav-item"><a class="nav-link" href="Forum.html">Forum</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<div class="container">
+  <div class="mb-4">
+    <input id="pesquisa" type="text" class="form-control" placeholder="🔍 Pesquise um código (ex: botão, formulário, API...)">
+  </div>
+
+  <div id="listaCodigos" class="row g-4"></div>
+</div>
+
+
+<footer class="text-center">
+  <div class="container">
+    <p class="mb-0">© 2025 Help-Tech. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<script>
+  const codigos = [
+    {
+      titulo: "Botão Colorido com Efeito Hover",
+      descricao: "Um botão simples e moderno feito com HTML e CSS.",
+      linguagem: "HTML + CSS",
+      codigo: `<button class="btn">Clique Aqui</button>
+
+<style>
+.btn {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.btn:hover {
+  background-color: #45a049;
+}
+</style>`
+    },
+    {
+      titulo: "Alerta Personalizado em JavaScript",
+      descricao: "Um alerta estilizado que substitui o alert padrão do navegador.",
+      linguagem: "JavaScript",
+      codigo: `function alertaPersonalizado(msg) {
+  const caixa = document.createElement('div');
+  caixa.style.position = 'fixed';
+  caixa.style.top = '20px';
+  caixa.style.right = '20px';
+  caixa.style.background = '#007bff';
+  caixa.style.color = '#fff';
+  caixa.style.padding = '10px 20px';
+  caixa.style.borderRadius = '8px';
+  caixa.textContent = msg;
+  document.body.appendChild(caixa);
+  setTimeout(() => caixa.remove(), 3000);
+}
+
+alertaPersonalizado("Olá, mundo!");`
+    },
+    {
+      titulo: "Formulário Simples de Contato",
+      descricao: "Um formulário básico de contato com campos e botão de envio.",
+      linguagem: "HTML",
+      codigo: `<form>
+  <label>Nome:</label>
+  <input type="text" placeholder="Seu nome">
+  <label>Email:</label>
+  <input type="email" placeholder="seuemail@email.com">
+  <label>Mensagem:</label>
+  <textarea placeholder="Digite sua mensagem..."></textarea>
+  <button type="submit">Enviar</button>
+</form>
+
+<style>
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 300px;
+}
+input, textarea {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+button {
+  background-color: #7F00D4;
+  color: white;
+  border: none;
+  padding: 8px;
+  border-radius: 6px;
+}
+button:hover {
+  background-color: #7F00D4;
+}
+</style>`
+    }
+  ];
+
+  const lista = document.getElementById('listaCodigos');
+  const pesquisa = document.getElementById('pesquisa');
+
+  function mostrarCodigos(filtro = "") {
+    lista.innerHTML = "";
+    codigos
+            .filter(c => c.titulo.toLowerCase().includes(filtro.toLowerCase()) ||
+                    c.descricao.toLowerCase().includes(filtro.toLowerCase()))
+            .forEach(c => {
+              const card = document.createElement('div');
+              card.className = 'col-md-6';
+              card.innerHTML = `
+            <div class="card code-card p-3">
+              <h5>${c.titulo}</h5>
+              <p class="text-muted mb-1">${c.descricao}</p>
+              <small class="badge bg-info mb-2">${c.linguagem}</small>
+              <pre><code>${c.codigo.replace(/</g, "&lt;")}</code></pre>
+            </div>`;
+              lista.appendChild(card);
+            });
+  }
+
+  pesquisa.addEventListener('input', e => mostrarCodigos(e.target.value));
+  mostrarCodigos();
+</script>
+
+
+</body>
+</html>

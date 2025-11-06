@@ -1,0 +1,380 @@
+.hero {
+    height: 90vh;
+    color: white;
+    display: flex;
+    align-items: center;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
+}
+
+.hero h1 {
+    font-size: 4rem;
+    font-weight: bold;
+}
+
+.section-padding {
+    padding: 60px 0;
+}
+
+footer {
+    background-color: #111;
+    color: #fff;
+    padding: 20px 0;
+}
+
+.logo {
+    height: 100px;
+}
+
+
+
+.color {
+    background-color: #004aad;
+    color: white;
+}
+
+.ajuste {
+    width: 44%;
+}
+
+/*Card*/
+.card {
+    width: 650px;
+    height: 310px;
+    border-radius: 20px;
+    background: #f5f5f5;
+    position: relative;
+    padding: 1.8rem;
+    border: 2px solid #c3c6ce;
+    transition: 0.5s ease-out;
+    overflow: visible;
+}
+
+.card-details {
+    color: black;
+    height: 100%;
+    gap: .5em;
+    display: grid;
+    place-content: center;
+}
+
+.card-button {
+    transform: translate(-50%, 125%);
+    width: 60%;
+    border-radius: 1rem;
+    border: none;
+    background-color: #004aad;
+    color: #fff;
+    font-size: 1rem;
+    padding: .5rem 1rem;
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    opacity: 0;
+    transition: 0.3s ease-out;
+}
+
+.text-body {
+    color: rgb(127, 0, 212);
+}
+
+.text-title {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.card:hover {
+    border-color: #004aad;
+    box-shadow: 0 4px 18px 0 rgba(0, 0, 0, 0.25);
+}
+
+.card:hover .card-button {
+    transform: translate(-50%, 50%);
+    opacity: 1;
+}
+
+/*--*/
+
+.linha-pequena {
+    width: 150px;
+    height: 4px;
+    background-color: #004aad;
+    margin: 20px auto;
+    border-radius: 2px;
+}
+
+.SobreHelpTech{
+    text-align: justify;
+    font-size: 18px;
+}
+
+.planos{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.textosPlanos{
+    text-align: center;
+}
+
+.textosPlanos h2{
+    font-size: 40px;
+    font-weight: bold;
+    margin: 0px;
+}
+
+.textosPlanos p{
+    font-family: Bahnschrift;
+    font-size: 15px;
+}
+
+p{
+    display: block;
+    margin-block-start: 3em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 33px;
+    unicode-bidi: isolate;
+}
+.cardPlano{
+    background-color: white;
+    width: 300px;
+    height: 430px;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.2);
+    border-radius: 20px;
+    margin-bottom: 40px;
+    transition: transform 0.3s;
+}
+
+.cardPlano:hover{
+    transform: scale(1.2);
+}
+
+.textoMega{
+    background-color: #004aad;
+    text-align: center;
+    padding: 10px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.textoMega h3{
+    color: white;
+    font-weight: bold;
+    font-size: 40px;
+    margin-bottom: 5px;
+}
+.textoPlano{
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    font-style: italic;
+}
+
+.conteudoCard{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.precoPlano{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    padding-bottom: 8px;
+}
+
+.preco{
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.mensal{
+    color: #7F00D4;
+}
+
+.itensPlano{
+    margin-top: 10px
+}
+
+.item{
+    font-family: "Dubai Light";
+    list-style-type: none;
+}
+
+ul{
+    display: block;
+    list-style-type: disc;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    padding-inline-start: 40px;
+    unicode-bidi: isolate;
+}
+
+.btnAssineAgora{
+    background-color: #004aad;
+    color: white;
+    border-radius: 50px;
+    width: 185px;
+    height: 50px;
+    font-weight: bold;
+    border: solid 1px darkblue;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+}
+
+.PlanosAcademicosTexto h4{
+    color: midnightblue;
+    font-style: italic;
+    font-size: 30px;
+}
+
+.PlanosAcademicosTexto strong{
+    color: darkblue;
+    font-size: 30px;
+}
+
+.FormContato{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* From Uiverse.io by omriluz */
+.form-container {
+    width: 400px;
+    background: linear-gradient(#7F00D4, #7F00D4) padding-box,
+    linear-gradient(145deg, transparent 35%,#004aad, darkblue) border-box;
+    border: 2px solid transparent;
+    padding: 32px 24px;
+    font-size: 14px;
+    font-family: inherit;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-sizing: border-box;
+    border-radius: 16px;
+    background-size: 200% 100%;
+    animation: gradient 5s ease infinite;
+}
+
+@keyframes gradient {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.form-container button:active {
+    scale: 0.95;
+}
+
+.form-container .form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-container .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.form-container .form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #7F00D4;
+    font-weight: 600;
+    font-size: 12px;
+}
+
+.form-container .form-group input {
+    width: 100%;
+    padding: 12px 16px;
+    border-radius: 8px;
+    color: #fff;
+    font-family: inherit;
+    background-color: transparent;
+    border: 1px solid #7F00D4;
+}
+
+.form-container .form-group textarea {
+    width: 100%;
+    padding: 12px 16px;
+    border-radius: 8px;
+    resize: none;
+    color: #fff;
+    height: 96px;
+    border: 1px solid #7F00D4;
+    background-color: transparent;
+    font-family: inherit;
+}
+
+.form-container .form-group input::placeholder {
+    opacity: 0.5;
+}
+
+.form-container .form-group input:focus {
+    outline: none;
+    border-color: #004aad;
+}
+
+.form-container .form-group textarea:focus {
+    outline: none;
+    border-color: #004aad;
+}
+
+.form-container .form-submit-btn {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    align-self: flex-start;
+    font-family: inherit;
+    color: #7F00D4;
+    font-weight: 600;
+    width: 40%;
+    background: #7F00D4;
+    border: 1px solid #7F00D4;
+    padding: 12px 16px;
+    font-size: inherit;
+    gap: 8px;
+    margin-top: 8px;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+.form-container .form-submit-btn:hover {
+    background-color: #fff;
+    border-color: #fff;
+}
+
+
+.video{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+.Titulo-de-BoasVindas{
+    display: flex;
+    align-content: center;
+    text-align: center;
+    justify-content: center;
+    font-size:xx-large;
+}
+
